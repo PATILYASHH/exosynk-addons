@@ -1,0 +1,10 @@
+{
+  "icons": {
+    "minVersion": "1.6.8",
+    "opensFrom": "1.6.8",
+    "credits": "Logos are trademarks and artwork of their owners, shown only to tell your accounts and payments apart. XPENC is not connected to or endorsed by these brands. Some marks from Simple Icons (CC0 1.0, simpleicons.org); letter badges drawn by XPENC."
+  },
+  "themes": { "minVersion": "1.6.8", "opensFrom": "1.6.8" },
+  "languages": { "minVersion": "1.6.6", "opensFrom": "1.6.6" },
+  "templates": { "minVersion": "1.6.6", "opensFrom": null }
+}

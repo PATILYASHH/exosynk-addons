@@ -1,0 +1,2 @@
+# Every pack has a checksum in index.json, so its line ends must never change.
+* text=auto eol=lf
