@@ -14,4 +14,4 @@ jobs:
         with: { node-version: 24 }
       - name: Every pack is one its app accepts
         run: node tools/build.mjs --check
-      - run: node --test tools/
+      - run: node --test tools/check.test.mjs
